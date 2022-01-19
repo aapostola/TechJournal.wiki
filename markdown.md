@@ -1,0 +1,1 @@
+Markdown is a markup language used to format elements (portions of text on a webpage).
