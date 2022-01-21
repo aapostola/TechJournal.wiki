@@ -1,0 +1,1 @@
+* pings are a method to test connectivity between devices. In the command prompt, we use **ping x**, where x is the target being connected to. This could be a website or an IP address.
