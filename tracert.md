@@ -1,0 +1,1 @@
+* tracert is a cmd command that displays the route and measures transit delays across an IP network. This specifically will report each router encountered between the device and the target. Each "new" router displayed is considered a hop.
