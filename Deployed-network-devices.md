@@ -1,1 +1,1 @@
-* In order to deploy a workstation in Packet Tracer
+* In order to deploy a workstation in Packet Tracer, you look at the bottom left, mouse over the icons until you find the desktop, then deploy your workstation of choice.
