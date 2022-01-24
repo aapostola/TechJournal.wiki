@@ -1,0 +1,1 @@
+* In order to access the command line terminal in Packet Tracer, you will need a device that can use the command prompt. Once you can do that double click on that device, click on the "desktop" tab, then double click the command prompt.
