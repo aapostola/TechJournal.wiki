@@ -1,0 +1,1 @@
+* In order to deploy a workstation in Packet Tracer
