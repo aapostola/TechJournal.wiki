@@ -1,0 +1,1 @@
+* the default gateway to a device is a private IP address assigned to the router. It is used to communicate through a network to other devices.
