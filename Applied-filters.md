@@ -1,0 +1,1 @@
+* to apply filters through Wireshark, you will need to have already started a capture. Once you're done, you type in what you are looking for in the filter search bar, and press enter. 
