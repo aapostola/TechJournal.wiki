@@ -1,0 +1,1 @@
+* A command-line interface (CLI) is a text-based user interface (UI) used to run programs, manage computer files and interact with the computer. In Packet Tracer, to configure a switch, you need to use a CLI to adjust certain parameters in order to work with the devices within a switch's network.
