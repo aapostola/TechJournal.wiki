@@ -1,0 +1,1 @@
+* show mac-address-table is a command in a switch's CLI that shows the currently
