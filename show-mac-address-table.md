@@ -1,1 +1,1 @@
-* show mac-address-table is a command in a switch's CLI that shows the currently
+* show mac-address-table is a command in a switch's CLI that shows the currently known mac address in every device's ARP cache. 
