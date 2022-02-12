@@ -1,0 +1,1 @@
+* To review packet details, you will need to have already sent packets from one device to another. Once done, just click the desired packet to review, then a window will pop up with extra information on the desired packet.
