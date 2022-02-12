@@ -1,0 +1,1 @@
+* In order to setup a gateway address, you first need to enter the device's config tab, then choose settings. Once done make sure the 'static' button is selected, then enter the gateway IP next to 'Gateway'.
