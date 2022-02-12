@@ -1,0 +1,1 @@
+* To capture/forward packets in packet tracer, begin by opening simulation mode. Next, make a connection/ping between one device and another. Now, as the packets are being transferred, they will be displayed on the simulation panel. To forward these packets, press the fast forward button in the play controls section of the simulation panel.
