@@ -1,0 +1,1 @@
+* In order to enter simulation mode, go to the bottom right corner of your screen. there will be to rounded box-like things that say "realtime" and "simulation". Click simulation to enter simulation mode.
