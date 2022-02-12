@@ -1,0 +1,1 @@
+* In order to setup IPs and subnet masks on different interfaces of a multilayer switch, first enter into the multilayer switch's config tab. Then, enter the preferred ethernet interface (should look something like 'FastEthernet0/1'). Under IP configuration, there will be text boxes to setup both the IP address and subnet mask.
