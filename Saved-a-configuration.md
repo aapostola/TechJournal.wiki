@@ -1,0 +1,1 @@
+* To save a configuration on the router, we need to start on the config tab of the router. On the settings section there will be a setting for NVRAM: Erase, and Save. Click save, and your configuration will be saved. If you click Erase, the config will be erased.
