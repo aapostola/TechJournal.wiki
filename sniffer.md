@@ -1,0 +1,1 @@
+* A sniffer is a software or hardware tool that allows the user to “sniff” or monitor your internet traffic in real-time, capturing all the data flowing to and from a device. 
